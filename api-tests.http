@@ -1,0 +1,46 @@
+### 1. Get all customers (200)
+GET http://localhost:8080/api/customers
+
+### 2. Get one customer by ID (200)
+GET http://localhost:8080/api/customers/2
+
+### 3. Create a customer (201)
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "Mohamed",
+  "lastName": "Ayad"
+}
+
+### 4. Update a customer (200)
+PUT http://localhost:8080/api/customers/2
+Content-Type: application/json
+
+{
+  "firstName": "Chloe",
+  "lastName": "Palmer"
+}
+
+### 5. Delete a customer (204)
+DELETE http://localhost:8080/api/customers/3
+
+### 6. Filter customers by name (200)
+GET http://localhost:8080/api/customers?name=Jack
+
+### 7. Customer that does not exist (404)
+GET http://localhost:8080/api/customers/999
+
+### 8. Invalid customer - missing last name (400)
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "NoLastName"
+}
+
+### 9. Application info (200)
+GET http://localhost:8080/api/info
+
+### 10. Statistics - added by partner (200)
+GET http://localhost:8080/api/customers/statistics
