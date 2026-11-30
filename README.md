@@ -32,6 +32,7 @@ src/main/java/com/example/crudwithvaadin/
 ├── CustomerRepository.java          # Spring Data repository (CRUD + filters)
 ├── CustomerRestController.java      # REST API: /api/customers
 ├── InfoController.java              # REST API: /api/info
+├── StatisticsController.java        # REST API: /api/customers/statistics (by my partner)
 ├── MainView.java                    # Vaadin page: grid, filter field, "New customer" button
 └── CustomerEditor.java              # Vaadin form with Save, Cancel and Delete
 api-tests.http                       # Example requests (IntelliJ HTTP Client format)
@@ -152,8 +153,8 @@ Example response of `GET /api/info`:
 ### Error responses and /api/info
 ![404, 400 and info](doc/10-404-400-info.png)
 
-### Statistics endpoint
-<!-- screenshot added after the partner's Pull Request is merged -->
+### Statistics endpoint (added by my partner via Pull Request #1)
+![Statistics](doc/13-statistics.png)
 
 ### Earlier screenshots (First Java CRUD – Vaadin UI)
 ![Startup log](doc/01-startup-log.png)
@@ -165,9 +166,10 @@ Example response of `GET /api/info`:
 
 ## Pull Requests
 
-- Partner's Pull Request in my repository (statistics endpoint): _link added after merge_
-- My Pull Request in my partner's repository: _link added after merge_
+- Partner's Pull Request in my repository (statistics endpoint, by Assil Sediri 73476): https://github.com/MOHAMEDAYAD-73180/First-Java-CRUD-REST/pull/1
+- My Pull Request in my partner's repository (statistics endpoint, by Mohamed Ayad 73180): https://github.com/Assil-sediri-73476/First-Java-CRUD-REST/pull/1
 
 ## Contributors
 
 - Mohamed Ayad (73180) – author
+- Assil Sediri (73476) – implemented `GET /api/customers/statistics` (`StatisticsController.java`) via Pull Request #1
